@@ -1,0 +1,12 @@
+# Configuração real do Supabase (cada instalação tem a sua)
+app/config.js
+
+# Arquivos gerados pelo app que trazem dados financeiros
+*.xlsx
+financas-backup-*.json
+
+# Sistema e ferramentas
+node_modules/
+.DS_Store
+Thumbs.db
+desktop.ini
